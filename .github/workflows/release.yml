@@ -38,7 +38,7 @@ jobs:
           sed -i '1,4d' CHANGELOG.md
 
       - name: GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           # Creates a draft release. Defaults to false
           draft: true
